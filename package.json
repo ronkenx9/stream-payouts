@@ -19,7 +19,7 @@
     "stripe": "^20.4.1",
     "tailwind-merge": "^3.5.0",
     "three": "^0.183.2",
-    "viem": "^2.47.5"
+    "viem": "^2.51.3"
   },
   "devDependencies": {
     "@types/node": "^20",
